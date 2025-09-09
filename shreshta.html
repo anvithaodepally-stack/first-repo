@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web devolpment</title>
+    <link rel="icon" herf="./"/>
+    <style>
+        .outer-div {
+            background: linear-gradient(45deg, brown, purple, skyblue, pink);
+            padding: 20px;
+            overflow: hidden;
+            margin-right: 20px;
+            box-shadow: 0px 9px 6px rgba(24, 9, 153, 0.986);
+            width: 100%;
+            background-size: 100% 100%;
+            animation: move 5s ease infinite;
+        }
+
+        .outer-div:hover .inner-div {
+            animation-play-state: paused;
+        }
+
+        @keyframes move {
+            0% {
+                background-position: 0% 25%;
+            }
+
+            50% {
+                background-position: 30% 36%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .inner-div:hover {
+            animation-play-state: running;
+        }
+
+        .inner-div {
+            display: flex;
+            padding: 20px 0px;
+            width: calc(250px*10);
+            animation: sliding 10s linear infinite;
+        }
+
+        img {
+            width: 250px;
+            height: 150;
+            margin-right: 20px;
+            box-shadow: 2px 2px 8px whitesmoke;
+            object-fit: cover;
+            border-radius: 5px;
+
+        }
+
+        @keyframes sliding {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="outer-div">
+        <div class="inner-div">
+
+            <img src="https://i0.wp.com/picjumbo.com/wp-content/uploads/beautiful-nature-mountain-scenery-with-flowers-free-photo.jpg?w=2210&quality=70"
+                width="300px" alt="image1">
+            <img src="https://th.bing.com/th/id/R.4a10cc5456ddb0170e461fc60b002a98?rik=E49HgzWnOvklZw&riu=http%3a%2f%2fbeddingnewsnow.com%2fwp-content%2fuploads%2f2024%2f06%2fphotos.png&ehk=Ko4PmfmN7jF%2baqhjYS9ihVYeD80x8yXuvld9vSOUIo8%3d&risl=&pid=ImgRaw&r=0"
+                width="300px" alt="image2">
+            <img src="https://i0.wp.com/picjumbo.com/wp-content/uploads/beautiful-nature-mountain-scenery-with-flowers-free-photo.jpg?w=2210&quality=70"
+                width="300px" alt="image3">
+            <img src="https://images.pexels.com/photos/9394657/pexels-photo-9394657.jpeg?cs=srgb&dl=pexels-asadphoto-9394657.jpg&fm=jpg"
+                width="300px" alt="image4">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.Xjwmoqspmexjmc_ij-h7ZwHaF7?r=0&w=1200&h=960&rs=1&pid=ImgDetMain&o=7&rm=3"
+                width="300px" alt="images">
+            <img src="https://i0.wp.com/picjumbo.com/wp-content/uploads/beautiful-nature-mountain-scenery-with-flowers-free-photo.jpg?w=2210&quality=70"
+                width="300px" alt="image1">
+            <img src="https://th.bing.com/th/id/R.4a10cc5456ddb0170e461fc60b002a98?rik=E49HgzWnOvklZw&riu=http%3a%2f%2fbeddingnewsnow.com%2fwp-content%2fuploads%2f2024%2f06%2fphotos.png&ehk=Ko4PmfmN7jF%2baqhjYS9ihVYeD80x8yXuvld9vSOUIo8%3d&risl=&pid=ImgRaw&r=0"
+                width="300px" alt="image2">
+            <img src="https://i0.wp.com/picjumbo.com/wp-content/uploads/beautiful-nature-mountain-scenery-with-flowers-free-photo.jpg?w=2210&quality=70"
+                width="300px" alt="image3">
+            <img src="https://images.pexels.com/photos/9394657/pexels-photo-9394657.jpeg?cs=srgb&dl=pexels-asadphoto-9394657.jpg&fm=jpg"
+                width="300px" alt="image4">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.Xjwmoqspmexjmc_ij-h7ZwHaF7?r=0&w=1200&h=960&rs=1&pid=ImgDetMain&o=7&rm=3"
+                width="300px" alt="images">
+
+        </div>
+    </div>
+</body>
+
+</html>
